@@ -1,0 +1,12 @@
+C:\Users\XPRISTO\Downloads\Telegram Desktop\MvcTodoApp_SV\TodoSolution\DataAccess\bin\Debug\net10.0\DataAccess.deps.json
+C:\Users\XPRISTO\Downloads\Telegram Desktop\MvcTodoApp_SV\TodoSolution\DataAccess\bin\Debug\net10.0\DataAccess.dll
+C:\Users\XPRISTO\Downloads\Telegram Desktop\MvcTodoApp_SV\TodoSolution\DataAccess\bin\Debug\net10.0\DataAccess.pdb
+C:\Users\XPRISTO\Downloads\Telegram Desktop\MvcTodoApp_SV\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\XPRISTO\Downloads\Telegram Desktop\MvcTodoApp_SV\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.AssemblyInfoInputs.cache
+C:\Users\XPRISTO\Downloads\Telegram Desktop\MvcTodoApp_SV\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.AssemblyInfo.cs
+C:\Users\XPRISTO\Downloads\Telegram Desktop\MvcTodoApp_SV\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\XPRISTO\Downloads\Telegram Desktop\MvcTodoApp_SV\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.sourcelink.json
+C:\Users\XPRISTO\Downloads\Telegram Desktop\MvcTodoApp_SV\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.dll
+C:\Users\XPRISTO\Downloads\Telegram Desktop\MvcTodoApp_SV\TodoSolution\DataAccess\obj\Debug\net10.0\refint\DataAccess.dll
+C:\Users\XPRISTO\Downloads\Telegram Desktop\MvcTodoApp_SV\TodoSolution\DataAccess\obj\Debug\net10.0\DataAccess.pdb
+C:\Users\XPRISTO\Downloads\Telegram Desktop\MvcTodoApp_SV\TodoSolution\DataAccess\obj\Debug\net10.0\ref\DataAccess.dll
